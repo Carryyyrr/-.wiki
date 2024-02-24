@@ -22,4 +22,5 @@ $i$入射角\
 $D$偏向角\
 $|\alpha_{0} - \alpha_{r}| = \pi -2i$ \
 $|\alpha_{0} - \alpha_{e}| = D$\
-最后画出来是一个具有最小值的类抛物线型图。。。
+【金山文档】 光学TP
+https://www.kdocs.cn/l/csvDGlBwY4lJ最后画出来是一个具有最小值的类抛物线型图。。。
