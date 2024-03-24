@@ -9,6 +9,8 @@ Au point ou il y a un cercle large au centre et les anneaux disparaissent, on es
 Le vernier donne $x_0$ = 0.875 +- 0.005mm
 # Meusure de e
 ## méthode graphique
+![I图](https://github.com/Carryyyrr/-/assets/158794202/5ef6b91d-b8a6-47a4-99fd-63bbf434ea31)
+
 D'apres la formule: $r_k$ = $f'(k/p_0)^{1/2}$, on peut tracer une courbe\
 $r^2$-k\
 ![TP5 Excel](https://github.com/Carryyyrr/-/assets/158794202/058d2a7e-ca04-4436-a162-4fdba03ccaf1)\
