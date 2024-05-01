@@ -1,4 +1,5 @@
 # Partie théorique
+<img width="842" alt="理论" src="https://github.com/Carryyyrr/-/assets/158794202/06bd4c7a-4581-4a47-93d2-0d8b3fcae97a">
 
 # Expérience
 1. Préparation de la solution d’éthanoate d’éthyle (EA) : calculer la masse de EA à
@@ -18,6 +19,7 @@ au moins neuf mesures.
 ![image](https://github.com/Carryyyrr/-/assets/158794202/35dea8e4-c658-428a-8b95-4cd4d72d9b58)
 ## Calculer $E_a$
 ![image](https://github.com/Carryyyrr/-/assets/158794202/0aee8a12-685c-45e3-bbb5-85430fb3c97d)
-## quesition 3
+## Quesition 3
 ![image](https://github.com/Carryyyrr/-/assets/158794202/0fced4b6-17db-45c3-bc2c-b39b0d2d548c)
-
+# Analyse des erreurs
+Comme tous les conteneurs n’ont pas été traités adiabatiquement, il est difficile de maintenir une température uniforme dans chaque groupe et l’erreur finale est la somme des erreurs des deux groupes. Par conséquent, les mesures expérimentales d’énergie d’activation diffèrent considérablement des valeurs théoriques.
